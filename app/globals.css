@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #fef6e4;
+  color: #1a1a2e;
+}
+
+.btn-primary {
+  @apply bg-coral text-white font-semibold px-5 py-2.5 rounded-lg hover:opacity-90 transition disabled:opacity-50;
+}
+
+.btn-secondary {
+  @apply bg-white border border-gray-300 text-ink font-semibold px-5 py-2.5 rounded-lg hover:bg-gray-50 transition;
+}
+
+.card {
+  @apply bg-white rounded-xl shadow-sm border border-gray-100 p-6;
+}
+
+.input-field {
+  @apply w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal;
+}
